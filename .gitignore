@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Editors
+.vscode/
+.idea/
+
+# Newly generated run artifacts
+results/summary_results.csv
+results/*_routes.png
+results/*_convergence.png
+
+# Keep archived and reproduced directory placeholders
+!results/frozen_report_results/**
+!results/reproduced/.gitkeep

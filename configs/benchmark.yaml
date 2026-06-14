@@ -1,0 +1,27 @@
+# Reference preset only. The unchanged submitted main.py does not load YAML.
+experiment:
+  name: benchmark
+data:
+  customers_file: data/customers.csv
+  depots_file: data/depots.csv
+problem:
+  vehicle_capacity: 50
+  vehicle_cost: 500
+sa:
+  initial_temperature: 30
+  final_temperature: 0.01
+  cooling_rate: 0.98
+  boltzmann_constant: 0.1111111111111111
+  iteration_factor: 6000
+  inner_iteration_factor: 100
+  max_non_improving: 150
+local_search:
+  steps: 100
+pso:
+  swarm_size: 5
+  max_iterations: 50
+  inertia_weight: 0.5
+  cognitive_coefficient: 2
+  social_coefficient: 2
+  sa_interval: 10
+  elite_k: 2
